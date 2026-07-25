@@ -18,7 +18,6 @@ Talk to me about
 - Solving Data structure and algorithm questions in **C++**
 
 
-![Avadhut's github stats](https://github-readme-stats.vercel.app/api?username=avadhutcodes&hide=["issues"]&show_icons=true)
 
 
 
