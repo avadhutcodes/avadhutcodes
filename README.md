@@ -3,7 +3,7 @@
 
 <img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
 
-[![Twitter Badge](https://img.shields.io/badge/-@Avadhut_Codes-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://x.com/Avadhut_Codes)](https://x.com/Avadhut_Codes) [![Linkedin Badge](https://img.shields.io/badge/-avadhutshinde1-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/avadhutshinde1/)](https://www.linkedin.com/in/harshkumarkhatri/) 
+[![Twitter Badge](https://img.shields.io/badge/-@Avadhut_Codes-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://x.com/Avadhut_Codes)](https://x.com/Avadhut_Codes) [![Linkedin Badge](https://img.shields.io/badge/-avadhutshinde1-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/avadhutshinde1/)](https://www.linkedin.com/in/avadhutshinde1/) 
 [![Gmail Badge](https://img.shields.io/badge/-avadhutrendergithub@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:avadhutrendergithub@gmail.com)](mailto:avadhutrendergithub@gmail.com)
 
 I am Avadhut Ganesh Shinde 😃. I am from Sangli, Maharashtra and currently doing my B.Tech from Walchand College of Engineering 🏫.I love to explore and learn about new things.
